@@ -1,0 +1,15 @@
+<svg width="160" height="160" viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Logotipo Banquetería Revas</title>
+  <desc id="desc">Monograma circular con las letras BR en tonos dorados.</desc>
+  <defs>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#dcbf8f" />
+      <stop offset="100%" stop-color="#b78a54" />
+    </linearGradient>
+  </defs>
+  <circle cx="80" cy="80" r="74" fill="none" stroke="url(#gold)" stroke-width="4" />
+  <circle cx="80" cy="80" r="60" fill="none" stroke="url(#gold)" stroke-width="1.5" stroke-dasharray="8 8" />
+  <path d="M65 110V50h21c18 0 30 9 30 24 0 12-7 21-19 24l19 12v0" fill="none" stroke="url(#gold)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M75 80h10c7 0 12-5 12-11s-5-11-12-11H65" fill="none" stroke="url(#gold)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M100 86c9 4 15 12 15 22" fill="none" stroke="url(#gold)" stroke-width="6" stroke-linecap="round" />
+</svg>

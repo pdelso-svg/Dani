@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contacta a Banquetería Revas para agendar una degustación o planificar tu próximo evento." />
+  <title>Contacto | Banquetería Revas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img src="assets/logo.svg" alt="Logotipo de Banquetería Revas" />
+      <div>
+        <span class="eyebrow">Banquetería</span>
+        <strong>Revas</strong>
+      </div>
+    </a>
+    <nav>
+      <a class="nav-link" href="index.html">Inicio</a>
+      <a class="nav-link" href="galeria.html">Galería</a>
+      <a class="nav-link active" href="contacto.html">Contacto</a>
+    </nav>
+  </header>
+
+  <main class="contact-layout">
+    <section class="contact-details">
+      <p class="eyebrow">Coordinemos tu evento</p>
+      <h1>Hablemos de sabores, estilo y logística</h1>
+      <p>
+        Agenda una degustación privada o solicita una propuesta integral. Nuestro equipo responde en menos de 24 horas para
+        que puedas concentrarte en disfrutar.
+      </p>
+      <ul>
+        <li>Teléfono y WhatsApp: <a href="tel:+56977772036">+56 9 7777 2036</a></li>
+        <li>Instagram: <a href="https://instagram.com/banqueteria.revas" target="_blank" rel="noreferrer">@banqueteria.revas</a></li>
+        <li>Correo: <a href="mailto:ddelso_chavez@hotmail.com">ddelso_chavez@hotmail.com</a></li>
+      </ul>
+    </section>
+
+    <section class="contact-form">
+      <h2>Cuéntanos sobre tu celebración</h2>
+      <form>
+        <label>
+          Nombre completo
+          <input type="text" name="nombre" placeholder="María Torres" required />
+        </label>
+        <label>
+          Tipo de evento
+          <select name="evento" required>
+            <option value="">Selecciona una opción</option>
+            <option value="boda">Boda</option>
+            <option value="cumpleanos">Cumpleaños</option>
+            <option value="corporativo">Evento corporativo</option>
+            <option value="privado">Celebración privada</option>
+          </select>
+        </label>
+        <label>
+          Fecha tentativo
+          <input type="date" name="fecha" />
+        </label>
+        <label>
+          Mensaje
+          <textarea name="mensaje" rows="4" placeholder="Número de invitados, inspiración de estilo, etc."></textarea>
+        </label>
+        <button class="btn primary" type="submit">Enviar consulta</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Banquetería Revas · Estilo impecable para cada evento.</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

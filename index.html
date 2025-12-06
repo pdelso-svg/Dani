@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Banquetería Revas crea experiencias gastronómicas elegantes para bodas, eventos corporativos y celebraciones privadas en Santiago." />
+  <title>Banquetería Revas | Experiencias memorables</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img src="assets/logo.svg" alt="Logotipo de Banquetería Revas" />
+      <div>
+        <span class="eyebrow">Banquetería</span>
+        <strong>Revas</strong>
+      </div>
+    </a>
+    <nav>
+      <a class="nav-link active" href="index.html">Inicio</a>
+      <a class="nav-link" href="galeria.html">Galería</a>
+      <a class="nav-link" href="contacto.html">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Servicio integral para eventos y celebraciones</p>
+        <h1>Experiencias gastronómicas que celebran tus historias</h1>
+        <p class="lead">
+          Banquetería Revas acompaña bodas, cumpleaños, aniversarios y eventos corporativos con menús a medida,
+          ambientación impecable y un equipo apasionado por los detalles.
+        </p>
+        <div class="cta-group">
+          <a class="btn primary" href="contacto.html">Planifiquemos tu evento</a>
+          <a class="btn ghost" href="galeria.html">Ver galería</a>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="assets/logo.svg" alt="Logotipo dorado de Banquetería Revas" />
+        <figcaption>El sello que distingue nuestras preparaciones</figcaption>
+      </figure>
+    </section>
+
+    <section class="highlights">
+      <article>
+        <h3>Bodas</h3>
+        <p>Ceremonias íntimas o recepciones multitudinarias con cocina de autor, montaje floral y servicio atento.</p>
+      </article>
+      <article>
+        <h3>Eventos corporativos</h3>
+        <p>Cocteles ejecutivos, lanzamientos y jornadas de networking con logística precisa y propuestas contemporáneas.</p>
+      </article>
+      <article>
+        <h3>Celebraciones privadas</h3>
+        <p>Cumpleaños, aniversarios o brunch familiares con menús personalizados y vajilla boutique.</p>
+      </article>
+    </section>
+
+    <section class="signature-experience">
+      <div>
+        <p class="eyebrow">Nuestra promesa</p>
+        <h2>Elegancia blanca, sabores memorables</h2>
+        <p>
+          Combinamos ingredientes de temporada con técnicas modernas para un resultado sofisticado y fresco. Cada detalle,
+          desde el primer boceto de menú hasta el último brindis, refleja un estilo pulcro y luminoso.
+        </p>
+      </div>
+      <ul>
+        <li>Diseño gastronómico creativo para todas las dietas.</li>
+        <li>Coordinación completa de montaje, servicio y proveedores.</li>
+        <li>Equipo presente en todo momento para que solo disfrutes.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Banquetería Revas · Estilo impecable para cada evento.</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
