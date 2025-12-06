@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Galería visual de Banquetería Revas: montajes elegantes, mesas blancas y detalles que elevan cada evento." />
+  <title>Galería | Banquetería Revas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img src="assets/logo.svg" alt="Logotipo de Banquetería Revas" />
+      <div>
+        <span class="eyebrow">Banquetería</span>
+        <strong>Revas</strong>
+      </div>
+    </a>
+    <nav>
+      <a class="nav-link" href="index.html">Inicio</a>
+      <a class="nav-link active" href="galeria.html">Galería</a>
+      <a class="nav-link" href="contacto.html">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="gallery-intro">
+      <p class="eyebrow">Memorias en blanco y dorado</p>
+      <h1>La primera mirada entra por los ojos</h1>
+      <p>
+        Esta selección resume nuestro estilo: luz natural, mesas blancas, detalles dorados y composiciones que celebran cada
+        historia. La primera imagen corresponde a nuestro logotipo, sello de calidad presente en cada evento.
+      </p>
+    </section>
+
+    <section class="gallery-grid">
+      <figure>
+        <img src="assets/logo.svg" alt="Logotipo dorado de la banquetería" />
+        <figcaption>Nuestro emblema, punto de partida para cada propuesta.</figcaption>
+      </figure>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80" alt="Mesa larga decorada con manteles blancos y copas de cristal" />
+        <figcaption>Montajes blancos con cristalería impecable.</figcaption>
+      </figure>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1496417263034-38ec4f0b665a?auto=format&fit=crop&w=900&q=80" alt="Plato gourmet con flores comestibles" />
+        <figcaption>Platos de autor pensados para cada paladar.</figcaption>
+      </figure>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?auto=format&fit=crop&w=900&q=80" alt="Brindis con copas doradas durante un matrimonio" />
+        <figcaption>Brindis elegantes para bodas inolvidables.</figcaption>
+      </figure>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1508979827776-e9f3cb54cac6?auto=format&fit=crop&w=900&q=80" alt="Postres individuales servidos en vajilla blanca" />
+        <figcaption>Postres delicados con presentación artística.</figcaption>
+      </figure>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=900&q=80" alt="Evento corporativo con iluminación cálida" />
+        <figcaption>Eventos corporativos con ambientación cálida y moderna.</figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Banquetería Revas · Estilo impecable para cada evento.</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
